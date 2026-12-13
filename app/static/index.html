@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Folio · Document intelligence</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#bfebc4" />
+          <path
+            d="M8 24V9h16M13 24V14h9M18 24v-5h5"
+            stroke="#142f33"
+            fill="none"
+            stroke-width="2.7"
+          /></svg
+        ><strong>Folio</strong><span>Finance operations</span
+        ><small>● &nbsp; Local index</small>
+      </nav>
+    </header>
+    <main>
+      <div class="row">
+        <div>
+          <h1>Document intelligence</h1>
+          <p id="stats">Opening workspace…</p>
+        </div>
+        <button id="import">＋ Import PDF</button
+        ><input id="file" type="file" accept=".pdf" hidden />
+      </div>
+      <section class="search">
+        <form>
+          <input
+            type="search"
+            id="query"
+            placeholder="Ask a question or enter a transaction reference"
+            aria-label="Question"
+            required
+            minlength="2"
+            maxlength="500"
+          /><button class="primary" id="find">Search pages ↗</button>
+        </form>
+        <div class="examples">
+          <button>Closing balance</button><button>Settlement date</button
+          ><button>INV-2048</button><button>Termin płatności faktury</button>
+        </div>
+        <details>
+          <summary>Optional AI extraction</summary>
+          <label
+            ><input type="checkbox" id="consent" disabled /> Send my next
+            question and up to three full pages of text to OpenAI. Charges may
+            apply.</label
+          >
+          <p id="config"></p>
+        </details>
+      </section>
+      <p id="alert" role="status"></p>
+      <section id="results" hidden>
+        <div class="row">
+          <h2>Search results</h2>
+          <button id="clear">Clear</button>
+        </div>
+        <div id="answer"></div>
+        <div id="hits"></div>
+      </section>
+      <div class="workspace">
+        <section class="library">
+          <h2>Library</h2>
+          <div id="list"></div>
+          <p>PDF only · 5 MB · 12 pages max.<br />Use fictional data only.</p>
+        </section>
+        <section class="paper">
+          <div class="row">
+            <b id="name"></b>
+            <div>
+              <button id="prev" aria-label="Previous page">‹</button>
+              <span id="number"></span>
+              <button id="next" aria-label="Next page">›</button>
+            </div>
+          </div>
+          <div class="canvas">
+            <a id="zoom" target="_blank" rel="noopener"
+              ><img id="image" alt="Source page. Open full size in a new tab."
+            /></a>
+          </div>
+        </section>
+        <section class="facts">
+          <div class="row">
+            <h2>Page fields</h2>
+            <b id="source"></b>
+          </div>
+          <p id="warning"></p>
+          <div id="fields"></div>
+          <button id="export">Download page JSON</button>
+          <details>
+            <summary>Extracted text</summary>
+            <pre id="body"></pre>
+          </details>
+        </section>
+      </div>
+      <footer>
+        Folio · Demo workspace &nbsp; / &nbsp; Verify all extracted values
+        against the original page.
+      </footer>
+    </main>
+    <script src="/static/main.js"></script>
+  </body>
+</html>

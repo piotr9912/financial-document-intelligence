@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+httpx>=0.28,<1
+pypdfium2>=5.0,<6
+pillow>=11,<14
+rapidocr==3.10.1
+onnxruntime>=1.22,<2
+sqlite-vec==0.1.9
+reportlab>=4.2,<5

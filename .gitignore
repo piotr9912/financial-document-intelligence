@@ -1,0 +1,11 @@
+.venv/
+.env*
+__pycache__/
+*.pyc
+.ruff_cache/
+*.sqlite3*
+*.pdf
+!samples/invoice.pdf
+!samples/statement.pdf
+!samples/trade-scan.pdf
+folio-*.json

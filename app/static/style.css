@@ -1,0 +1,290 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f5f4;
+  color: #142e31;
+  font: 14px/1.5 system-ui;
+}
+header {
+  background: #112e31;
+  color: white;
+}
+nav,
+main {
+  max-width: 1390px;
+  padding: 0 36px;
+  margin: auto;
+}
+nav,
+.row,
+form,
+.examples {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+nav {
+  height: 64px;
+}
+nav strong {
+  font-size: 23px;
+  letter-spacing: -0.7px;
+}
+nav span {
+  padding-left: 17px;
+  border-left: 1px solid #638282;
+  color: #bfd0cf;
+}
+small {
+  margin-left: auto;
+  color: #bfebc4;
+  font-size: 13px;
+}
+.row {
+  justify-content: space-between;
+}
+main {
+  padding-top: 25px;
+}
+h1 {
+  font-size: 31px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+h2 {
+  font-size: 17px;
+  margin: 0;
+}
+p,
+footer,
+#number {
+  font-size: 13px;
+  color: #52686a;
+  margin: 5px 0;
+}
+button,
+input {
+  font: inherit;
+  background: white;
+  color: inherit;
+  padding: 9px 14px;
+  border: 1px solid #ccd9d6;
+  border-radius: 8px;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover,
+.picked {
+  background: #e8f4ec;
+  border-color: #78ab99;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.primary,
+.primary:hover {
+  color: white;
+  background: #126552;
+  border-color: #126552;
+}
+section {
+  border: 1px solid #dce5e2;
+  background: white;
+  border-radius: 14px;
+  padding: 19px;
+  min-width: 0;
+}
+.search,
+#results,
+.workspace {
+  margin: 16px 0;
+}
+form input {
+  flex: 1;
+  min-width: 160px;
+  padding: 12px 15px;
+  background: #f8faf9;
+}
+form button {
+  padding: 12px 23px;
+}
+.examples {
+  gap: 7px;
+  margin-top: 12px;
+}
+.examples button {
+  padding: 5px 11px;
+  font-size: 12px;
+  border-radius: 24px;
+  color: #356156;
+  background: #f2f7f5;
+  border: 1px solid #dce9e4;
+}
+details {
+  margin-top: 13px;
+  font-size: 13px;
+}
+summary {
+  cursor: pointer;
+  color: #196454;
+  font-weight: 600;
+}
+label {
+  display: block;
+  margin-top: 9px;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr) 302px;
+  gap: 16px;
+  align-items: start;
+}
+.library h2 {
+  margin-bottom: 16px;
+}
+.library p {
+  margin: 20px 0 0;
+}
+#list {
+  max-height: 558px;
+  overflow: auto;
+}
+#list button,
+#hits button,
+#answer button {
+  width: 100%;
+  text-align: left;
+  overflow-wrap: anywhere;
+  display: block;
+  margin-bottom: 8px;
+}
+#list button {
+  padding: 13px 10px;
+}
+button span {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+  color: #51696a;
+  margin-top: 4px;
+}
+.paper {
+  padding: 0;
+  overflow: hidden;
+}
+.paper .row {
+  padding: 12px 18px;
+}
+.paper button {
+  padding: 3px 11px;
+  font-size: 18px;
+}
+.canvas {
+  padding: 20px;
+  background: #e1e9e7;
+}
+img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 2px 6px #19353525;
+  cursor: zoom-in;
+}
+.facts p {
+  margin: 9px 0 16px;
+}
+.field {
+  border-top: 1px solid #e6eceb;
+  padding: 10px 0;
+}
+.field span {
+  font-size: 12px;
+  color: #536969;
+  display: block;
+}
+#source {
+  background: #e0f2e7;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #17654d;
+  padding: 4px 9px;
+}
+#export {
+  width: 100%;
+  margin-top: 10px;
+}
+pre {
+  white-space: pre-wrap;
+}
+pre,
+#name,
+.field,
+#answer,
+#alert {
+  overflow-wrap: anywhere;
+}
+#hits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+#hits button {
+  font-weight: 500;
+}
+#hits button span {
+  color: #17654d;
+}
+#alert {
+  color: #9e4a0f;
+}
+footer {
+  margin: 24px 0 40px;
+}
+@media (max-width: 1000px) {
+  .workspace {
+    grid-template-columns: 1fr 1fr;
+  }
+  .library {
+    grid-column: 1/-1;
+  }
+  #list {
+    display: flex;
+    gap: 8px;
+  }
+  #list button {
+    min-width: 145px;
+  }
+  main,
+  nav {
+    padding: 12px 16px;
+  }
+}
+@media (max-width: 680px) {
+  .workspace {
+    display: flex;
+    flex-direction: column;
+  }
+  .workspace section {
+    width: 100%;
+  }
+  nav span {
+    display: none;
+  }
+  form button {
+    width: 100%;
+  }
+  .canvas {
+    padding: 10px;
+  }
+  h1 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,11 @@
+*
+!requirements.txt
+!app/
+!app/*.py
+!app/static/
+!app/static/*
+!samples/
+!samples/invoice.pdf
+!samples/statement.pdf
+!samples/trade-scan.pdf
+**/__pycache__/
